@@ -1,0 +1,47 @@
+{
+  "extends": "./node_modules/@kinvolk/headlamp-plugin/config/plugins-tsconfig.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "types": [],
+    "paths": {
+      "@iconify/react": [
+        "node_modules/@kinvolk/headlamp-plugin/node_modules/@iconify/react/src/icon.js"
+      ],
+      "@kinvolk/headlamp-plugin/lib/components/resourceMap/graph/graphModel": [
+        "node_modules/@kinvolk/headlamp-plugin/lib/components/resourceMap/graph/graphModel.d.ts"
+      ],
+      "@kinvolk/headlamp-plugin/lib/k8s/cluster": [
+        "node_modules/@kinvolk/headlamp-plugin/lib/lib/k8s/cluster.d.ts"
+      ],
+      "@kinvolk/headlamp-plugin/lib/k8s/crd": [
+        "node_modules/@kinvolk/headlamp-plugin/lib/lib/k8s/crd.d.ts"
+      ],
+      "@kinvolk/headlamp-plugin/lib/k8s": [
+        "node_modules/@kinvolk/headlamp-plugin/lib/lib/k8s/index.d.ts"
+      ],
+      "@kinvolk/headlamp-plugin/lib/components/common": [
+        "node_modules/@kinvolk/headlamp-plugin/lib/components/common/index.d.ts"
+      ],
+      "@kinvolk/headlamp-plugin/lib": [
+        "node_modules/@kinvolk/headlamp-plugin/lib/index.d.ts"
+      ],
+      "@mui/material/*": [
+        "node_modules/@kinvolk/headlamp-plugin/node_modules/@mui/material/*",
+        "node_modules/@mui/material/*"
+      ],
+      "@mui/system": [
+        "node_modules/@kinvolk/headlamp-plugin/node_modules/@mui/system",
+        "node_modules/@mui/system"
+      ],
+      "react-router": [
+        "node_modules/@kinvolk/headlamp-plugin/node_modules/react-router",
+        "node_modules/react-router"
+      ],
+      "react": [
+        "node_modules/@kinvolk/headlamp-plugin/node_modules/@types/react",
+        "node_modules/@types/react"
+      ]
+    }
+  },
+  "include": ["./src/**/*"]
+}
